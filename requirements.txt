@@ -1,0 +1,7 @@
+# mediapipe pulls in opencv-contrib-python; don't also install opencv-python
+# (both provide cv2 and they conflict).
+mediapipe>=0.10.30
+spotipy>=2.25
+python-dotenv>=1.0
+Pillow>=10.1
+numpy
